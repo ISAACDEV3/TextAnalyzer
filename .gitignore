@@ -1,0 +1,16 @@
+# Compiled binaries and object files
+*.exe
+*.o
+*.obj
+*.out
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local environments and IDE configs
+.vscode/
+.idea/
+.DS_Store

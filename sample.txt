@@ -1,0 +1,6 @@
+The quick brown fox jumps over the lazy dog. 
+The dog didn't seem to care about the fox, because it was too lazy. 
+Is this a text analyzer? Yes, it is!
+Let's test this Python script now.
+ 
+ Code made by ISAACDEV3
